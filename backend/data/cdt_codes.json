@@ -1,0 +1,89 @@
+{
+  "_meta": {
+    "note": "Local CDT lookup for the v1 prototype. CDT is an ADA-copyrighted work; this file is a small curated subset used for prototype development only and MUST be replaced by a properly ADA-licensed code set before any real use. See design doc 4.2 and open question 4.",
+    "source": "PROTOTYPE PLACEHOLDER - not a licensed CDT distribution",
+    "version": "prototype-subset-v1"
+  },
+  "codes": [
+    {
+      "code": "D2391",
+      "description": "Resin-based composite - one surface, posterior",
+      "category": "restorative",
+      "procedure_keywords": ["composite filling", "filling", "composite", "restoration"],
+      "required_attachments": [],
+      "narrative_requirements": ["tooth", "condition", "medical_necessity"]
+    },
+    {
+      "code": "D2392",
+      "description": "Resin-based composite - two surfaces, posterior",
+      "category": "restorative",
+      "procedure_keywords": ["composite filling", "filling", "composite", "restoration"],
+      "required_attachments": [],
+      "narrative_requirements": ["tooth", "condition", "medical_necessity"]
+    },
+    {
+      "code": "D2740",
+      "description": "Crown - porcelain/ceramic",
+      "category": "restorative",
+      "procedure_keywords": ["crown", "cap", "ceramic crown", "porcelain crown"],
+      "required_attachments": ["preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity", "prior_treatment"]
+    },
+    {
+      "code": "D2750",
+      "description": "Crown - porcelain fused to high noble metal",
+      "category": "restorative",
+      "procedure_keywords": ["crown", "cap", "pfm crown", "metal crown"],
+      "required_attachments": ["preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity", "prior_treatment"]
+    },
+    {
+      "code": "D2950",
+      "description": "Core buildup, including any pins when required",
+      "category": "restorative",
+      "procedure_keywords": ["core buildup", "buildup", "post and core"],
+      "required_attachments": ["preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity"]
+    },
+    {
+      "code": "D3330",
+      "description": "Endodontic therapy, molar (excluding final restoration)",
+      "category": "endodontic",
+      "procedure_keywords": ["root canal", "endodontic therapy", "endo", "rct"],
+      "required_attachments": ["preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity"]
+    },
+    {
+      "code": "D3320",
+      "description": "Endodontic therapy, premolar (excluding final restoration)",
+      "category": "endodontic",
+      "procedure_keywords": ["root canal", "endodontic therapy", "endo", "rct"],
+      "required_attachments": ["preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity"]
+    },
+    {
+      "code": "D4341",
+      "description": "Periodontal scaling and root planing - four or more teeth per quadrant",
+      "category": "periodontic",
+      "procedure_keywords": ["perio scaling", "scaling and root planing", "srp", "periodontal scaling", "deep cleaning"],
+      "required_attachments": ["perio_charting", "preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity"]
+    },
+    {
+      "code": "D4342",
+      "description": "Periodontal scaling and root planing - one to three teeth per quadrant",
+      "category": "periodontic",
+      "procedure_keywords": ["perio scaling", "scaling and root planing", "srp", "periodontal scaling"],
+      "required_attachments": ["perio_charting", "preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity"]
+    },
+    {
+      "code": "D7140",
+      "description": "Extraction, erupted tooth or exposed root (elevation/forceps removal)",
+      "category": "oral_surgery",
+      "procedure_keywords": ["extraction", "extract", "tooth removal"],
+      "required_attachments": ["preop_radiograph"],
+      "narrative_requirements": ["tooth", "condition", "radiographic_evidence", "medical_necessity"]
+    }
+  ]
+}

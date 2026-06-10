@@ -1,0 +1,4185 @@
+[
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0169",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0244",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0126",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0105",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0143",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "14",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0035",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "31",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0235",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "13",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0103",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "5",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0054",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "4",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0207",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "31",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0010",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0212",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0132",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0057",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0019",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0085",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "12",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0040",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0192",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0111",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0177",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "30",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0217",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0050",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "12",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0119",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "29",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0084",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0243",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0002",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0122",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0171",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "29",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0031",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0018",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0131",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "31",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0168",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "14",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0138",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "29",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0051",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0211",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0144",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "19",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0152",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "29",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0199",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "4",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0195",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0203",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0029",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "31",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0165",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0062",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0079",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "29",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0215",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "21",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0173",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "21",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0209",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "19",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0198",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0208",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0246",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "20",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0140",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0218",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0117",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0008",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "15",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0189",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0115",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "28",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0185",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0056",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0249",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "4",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0161",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0065",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0082",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0061",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0088",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0059",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "19",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0106",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0196",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0007",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "21",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0182",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0134",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0157",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0124",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0026",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0044",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D7140",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0175",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0033",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "19",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0136",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "3",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0094",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "12",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0087",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0058",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0092",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "4",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0055",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0096",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0034",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0127",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0188",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "13",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0076",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0063",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D7140",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0153",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "30",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0027",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "19",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0005",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0013",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "13",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0158",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "4",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0078",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "19",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0114",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0036",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0045",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "20",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0219",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0077",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "5",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0236",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "21",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0112",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "3",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0164",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0101",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "15",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0135",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0222",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "21",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0108",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "21",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0245",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0048",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "19",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0180",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "29",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0006",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0032",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "20",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0020",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "20",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0191",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0133",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "3",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0178",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "2",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0129",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "4",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0046",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0250",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0163",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "13",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0047",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0193",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "18",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0090",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0104",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0024",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0012",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0025",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0028",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0049",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "20",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0149",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0130",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0213",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "28",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0170",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0067",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "19",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0145",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0220",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "31",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0017",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "31",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0091",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0023",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0118",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "29",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0204",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0242",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "28",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0247",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "29",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0053",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "18",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0120",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "28",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0102",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "28",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0015",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "20",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0183",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0216",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "20",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0052",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0098",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0225",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0142",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "19",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0139",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0022",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0137",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "30",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0089",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0128",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "21",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0141",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "13",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0071",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0226",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "15",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0147",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "19",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0037",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0074",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "14",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0011",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "29",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0151",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "31",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0041",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "29",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0109",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "20",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0069",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0068",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0083",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "4",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0001",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "18",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0073",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0201",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "13",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0060",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0155",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0179",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "12",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0237",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "30",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0233",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "19",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0097",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0064",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "4",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0110",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0150",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0231",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "31",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0190",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0039",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0240",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0186",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0224",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0197",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D7140",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0229",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "21",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0181",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "15",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0238",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0160",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0223",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "20",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0072",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0075",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "31",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0086",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "30",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0146",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0194",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "19",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0070",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "20",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0116",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0202",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D7140",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0200",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0099",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0123",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "30",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": false,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0107",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "5",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0206",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "21",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0162",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0042",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0166",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0093",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "19",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0030",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "19",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0205",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0038",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "14",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0248",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0174",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "31",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0121",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "4",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0113",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "18",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0230",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "18",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0148",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "30",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0095",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "12",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0081",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "31",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0241",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "20",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0156",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0125",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0214",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "19",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0221",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0043",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0154",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "2",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0187",
+    "provider": "Dr. Whitlock",
+    "payer": "Cascade Dental",
+    "tooth": "15",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0232",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0080",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "5",
+    "condition": "fractured cusp",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0100",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0021",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "documentation insufficient to establish medical necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0159",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "15",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0210",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "2",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0176",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": true,
+    "prior_treatment": "previous endodontic access",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2740",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0167",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "13",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0227",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "moderate chronic periodontitis",
+    "procedure": "perio scaling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph",
+      "perio_charting"
+    ],
+    "cdt_code_submitted": "D4341",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0004",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "2",
+    "condition": "recurrent caries, mesial surface",
+    "procedure": "crown",
+    "radiographic_evidence": false,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [],
+    "cdt_code_submitted": "D2740",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0016",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "13",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0003",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D3330",
+    "outcome": "denied",
+    "denial_reason": "no radiographic evidence supporting necessity"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0009",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "14",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "denied",
+    "denial_reason": "procedure considered not medically necessary at this time"
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0184",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0014",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "5",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "composite restoration placed 2021",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0234",
+    "provider": "Dr. Whitlock",
+    "payer": "Northwind PPO",
+    "tooth": "14",
+    "condition": "irreversible pulpitis",
+    "procedure": "root canal",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D3330",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0066",
+    "provider": "Dr. Ortiz",
+    "payer": "Cascade Dental",
+    "tooth": "12",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": false,
+    "prior_treatment": null,
+    "attachments_present": [],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0228",
+    "provider": "Dr. Ortiz",
+    "payer": "Evergreen Health",
+    "tooth": "30",
+    "condition": "mesial caries, two surfaces",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": null,
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2392",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0239",
+    "provider": "Dr. Whitlock",
+    "payer": "Evergreen Health",
+    "tooth": "3",
+    "condition": "non-restorable tooth",
+    "procedure": "extraction",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D7140",
+    "outcome": "approved",
+    "denial_reason": null
+  },
+  {
+    "source": "synthetic",
+    "patient_ref": "MRFD-0172",
+    "provider": "Dr. Ortiz",
+    "payer": "Northwind PPO",
+    "tooth": "19",
+    "condition": "occlusal caries",
+    "procedure": "composite filling",
+    "radiographic_evidence": true,
+    "prior_treatment": "MOD amalgam placed 2019",
+    "attachments_present": [
+      "preop_radiograph"
+    ],
+    "cdt_code_submitted": "D2391",
+    "outcome": "denied",
+    "denial_reason": "missing prior treatment history"
+  }
+]

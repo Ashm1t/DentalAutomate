@@ -1,0 +1,8 @@
+# DentalClaim AI - v1 prototype backend
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+
+# Optional: only needed to use the real hosted-model adapter in app/llm.py.
+# The engine runs fully without it via the deterministic stub provider.
+# anthropic>=0.40
